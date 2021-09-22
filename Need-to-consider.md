@@ -1,0 +1,1 @@
+* CSS Variables instead of SCSS - https://codyhouse.co/blog/post/css-custom-properties-vs-sass-variables
